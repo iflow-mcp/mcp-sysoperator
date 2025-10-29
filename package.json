@@ -1,9 +1,12 @@
 {
-  "name": "mcp-sysoperator",
+  "name": "@iflow-mcp/mcp-sysoperator",
   "version": "0.1.0",
   "description": "Model Context Protocol server for Infrastructure as Code operations (Ansible, Terraform)",
   "main": "build/index.js",
   "type": "module",
+  "bin": {
+    "mcp-sysoperator": "build/index.js"
+  },
   "scripts": {
     "build": "tsc && node -e \"require('fs').chmodSync('build/index.js', '755')\"",
     "start": "node build/index.js",
